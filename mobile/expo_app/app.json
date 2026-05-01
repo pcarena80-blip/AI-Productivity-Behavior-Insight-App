@@ -1,0 +1,21 @@
+{
+    "expo":  {
+                 "name":  "AI Productivity \u0026 Behavior Insight App",
+                 "slug":  "ai-productivity-behavior-insight-app",
+                 "version":  "0.1.0",
+                 "orientation":  "portrait",
+                 "userInterfaceStyle":  "light",
+                 "assetBundlePatterns":  [
+                                             "**/*"
+                                         ],
+                 "ios":  {
+                             "supportsTablet":  true
+                         },
+                 "android":  {
+                                 "adaptiveIcon":  {
+                                                      "backgroundColor":  "#F6F5F2"
+                                                  }
+                             },
+                 "icon":  "./assets/icon.png"
+             }
+}

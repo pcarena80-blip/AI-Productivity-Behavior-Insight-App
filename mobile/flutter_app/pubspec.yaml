@@ -1,0 +1,14 @@
+﻿name: ai_productivity_behavior_insight_app
+description: A realistic productivity and behavior insight mobile MVP.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
